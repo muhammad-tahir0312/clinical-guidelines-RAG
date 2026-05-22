@@ -1,0 +1,90 @@
+{
+  "documents": [
+    {
+      "filename": "2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure.pdf",
+      "group": "guidelines",
+      "doc_type": "clinical guideline",
+      "content_type": "recommendations, EF thresholds, device indications, and staging",
+      "conditions": ["heart_failure", "DCM", "HCM", "RCM"],
+      "intended_use": "diagnosis and management decisions in heart failure and cardiomyopathy"
+    },
+    {
+      "filename": "2022 AHA-ACC-HFSA Guideline forthe Management of Heart Failure.pdf",
+      "group": "guidelines",
+      "doc_type": "clinical guideline",
+      "content_type": "therapy classes, ICD/CRT indications, and EF-based recommendations",
+      "conditions": ["heart_failure", "DCM"],
+      "intended_use": "evidence-based recommendations for heart failure management"
+    },
+    {
+      "filename": "2023 ESC Guidelines for the management.pdf",
+      "group": "guidelines",
+      "doc_type": "clinical guideline",
+      "content_type": "diagnostic classifications and management of cardiomyopathies",
+      "conditions": ["DCM", "HCM", "RCM"],
+      "intended_use": "classification and treatment guidance for cardiomyopathy"
+    },
+    {
+      "filename": "CMR in Patients With Severe Myocarditis.pdf",
+      "group": "cmr_imaging",
+      "doc_type": "CMR specialty paper",
+      "content_type": "myocarditis imaging findings and tissue characterization",
+      "conditions": ["myocarditis", "cmr_mapping"],
+      "intended_use": "CMR criteria and findings in severe myocarditis"
+    },
+    {
+      "filename": "Cardiovascular Magnetic Resonance inNonischemic Myocardial Inﬂammation.pdf",
+      "group": "cmr_imaging",
+      "doc_type": "CMR specialty paper",
+      "content_type": "nonischemic inflammation imaging and mapping",
+      "conditions": ["myocarditis", "cmr_mapping"],
+      "intended_use": "CMR diagnostic criteria for inflammatory cardiomyopathy"
+    },
+    {
+      "filename": "Cardiovascular magnetic resonance imaging for inflammatory heart diseases.pdf",
+      "group": "cmr_imaging",
+      "doc_type": "CMR specialty paper",
+      "content_type": "imaging signs of inflammatory heart disease",
+      "conditions": ["myocarditis", "cmr_mapping"],
+      "intended_use": "CMR criteria and interpretation for inflammatory disease"
+    },
+    {
+      "filename": "Clinical recommendations for cardiovascular magnetic resonance mapping of T1, T2, T2*, and extracellular volume.pdf",
+      "group": "cmr_imaging",
+      "doc_type": "CMR consensus recommendations",
+      "content_type": "T1/T2/ECV mapping acquisition and thresholds",
+      "conditions": ["cmr_mapping", "myocarditis"],
+      "intended_use": "technical guidance and diagnostic thresholds for mapping"
+    },
+    {
+      "filename": "Myocardial T1 mapping and extracellular volume quantification: a Society for Cardiovascular Magnetic Resonance (SCMR) and CMR Working Group of the European Society of Cardiology consensus statement.pdf",
+      "group": "cmr_imaging",
+      "doc_type": "CMR consensus statement",
+      "content_type": "T1 mapping and ECV interpretation",
+      "conditions": ["cmr_mapping", "myocarditis"],
+      "intended_use": "interpretation and diagnostic context for T1/ECV"
+    },
+    {
+      "filename": "Performance of T1 and T2 Mapping Cardiovascular Magnetic Resonance to Detect Active Myocarditis in Patients With Recent-Onset Heart Failure.pdf",
+      "group": "cmr_imaging",
+      "doc_type": "CMR clinical study",
+      "content_type": "T1/T2 mapping performance for myocarditis",
+      "conditions": ["myocarditis", "cmr_mapping"],
+      "intended_use": "diagnostic performance and thresholds for mapping"
+    }
+  ],
+  "defaults": {
+    "guidelines": {
+      "doc_type": "clinical guideline",
+      "content_type": "diagnostic classifications and management recommendations",
+      "conditions": ["heart_failure", "DCM", "HCM", "RCM"],
+      "intended_use": "clinical decision support for cardiomyopathy and heart failure"
+    },
+    "cmr_imaging": {
+      "doc_type": "CMR specialty paper",
+      "content_type": "CMR tissue characterization and mapping criteria",
+      "conditions": ["myocarditis", "cmr_mapping"],
+      "intended_use": "CMR diagnostic criteria and imaging thresholds"
+    }
+  }
+}
